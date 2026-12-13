@@ -1,7 +1,7 @@
 {
   "name": "ClipDock",
   "short_name": "ClipDock",
-  "description": "A private, searchable visual workspace for screenshots on Windows.",
+  "description": "Capture and search screenshots locally on Windows. Use ClipDock Pro to make step-by-step guides.",
   "start_url": "/",
   "display": "browser",
   "background_color": "#0b1113",

@@ -27,10 +27,10 @@
 </head>
 <body>
   <a class="skipLink" href="#main">Skip to content</a>
-  <header class="siteHeader"><div class="shell headerInner"><a class="brandLockup" href="/" aria-label="ClipDock home"><span class="brandMark" aria-hidden="true"></span><span>ClipDock</span></a><nav class="headerNav" aria-label="Primary navigation"><a href="/">Home</a><a href="/#guides">Guides</a><a href="/support.html">Support</a><a class="button buttonSmall headerStore" href="https://apps.microsoft.com/detail/9NG4M120496J?cid=clipdock_privacy_header" target="_blank" rel="noopener noreferrer">Get ClipDock</a></nav></div></header>
+  <header class="siteHeader"><div class="shell headerInner"><a class="brandLockup" href="/" aria-label="ClipDock home"><span class="brandMark" aria-hidden="true"></span><span>ClipDock</span></a><nav class="headerNav" aria-label="Primary navigation"><a href="/">Home</a><a href="/#guides">Guides</a><a href="/support.html">Support</a><a class="headerHelp" href="/docs/">Help</a><a class="button buttonSmall headerStore" href="https://apps.microsoft.com/detail/9NG4M120496J?cid=clipdock_privacy_header" target="_blank" rel="noopener noreferrer">Get ClipDock</a></nav></div></header>
 
   <main id="main">
-    <div class="shell legalHero"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>›</span><span>Privacy</span></nav><p class="eyebrow">Privacy policy</p><h1>Local by default, explicit when data leaves.</h1><p>Effective date: 2026-10-31. This policy explains how ClipDock processes screenshots, OCR text, metadata, diagnostics and backups.</p></div>
+    <div class="shell legalHero"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>›</span><span>Privacy</span></nav><p class="eyebrow">Privacy policy</p><h1>Local by default, explicit when data leaves.</h1><p>Effective date: 2026-12-13. This policy explains how ClipDock processes screenshots, OCR text, metadata, diagnostics and backups.</p></div>
     <div class="shell legalBody">
       <div class="callout"><strong>The short version</strong><p>ClipDock does not operate a screenshot cloud account or hosted OCR service. Your library and OCR stay on the Windows device by default. A backup is created only in a location you choose.</p></div>
 
@@ -53,11 +53,18 @@
       <h2>5. Permissions and system capabilities</h2>
       <ul><li><strong>Screen capture and window interaction:</strong> capture the screen and enable region selection.</li><li><strong>Clipboard access:</strong> read or write images and text, such as copying OCR text.</li><li><strong>File-system access:</strong> store workspaces locally, export images, migrate and back up data.</li></ul>
 
+      <h3>Optional local tools in the 2.4 preview</h3>
+      <p><a href="/docs/collect/">Collect copied images</a> starts only when you turn it on for a session. Images copied by other apps can appear in its review window. The session keeps temporary copies in memory for review. Only images you confirm for saving are added to the library. Pause before copying private material. Close and discard the session to release unsaved items. This does not clear the Windows clipboard or its history.</p>
+      <p><a href="/docs/folders/">Folder import</a> reads the local folder and subfolders you select. After you review the rules and start watching, it can import matching images automatically while ClipDock runs. Closing the settings window alone does not stop watching. Use Stop watching. Local rules and import records can include file paths and image fingerprints.</p>
+      <p><a href="/docs/sessions/">Capture sessions</a> can record source application and window titles if you choose. Titles can contain sensitive names. Similar-image search processes images and stores search information locally. Review any images, text, notes and titles before exporting or sharing them.</p>
+      <h3>Help center search</h3>
+      <p>The <a href="/docs/">help center</a> searches a static index in your browser. It does not send the words you type to a search service. Loading a page or opening a link still makes a normal request to the host.</p>
+
       <h2>6. Diagnostics and sensitive information</h2>
       <p>ClipDock does not intentionally include screenshot pixels, OCR text or full local file paths in Store diagnostics. Local logs and exported files can still reflect names you chose. Review copied diagnostics and attachments before sending them to support.</p>
 
       <h2>7. How to delete your data</h2>
-      <ul><li>You can delete images and eligible workspaces within the app. Deleted content may remain in ClipDock's recently deleted area, Windows Recycle Bin or a backup point until you remove it there.</li><li>You can delete the local workspaces folder and any user-chosen backup folders to remove those copies. Folder locations are available from app settings and diagnostics.</li><li>Uninstalling the app may not delete user-created libraries, exports or backups. Remove those files separately if you no longer want them.</li></ul>
+      <ul><li>You can delete images and eligible workspaces within the app. ClipDock trash has a 30-day retention period. Eligible deleted workspaces and their local images can be permanently removed when ClipDock starts after that period. This cleanup does not use the Windows Recycle Bin. Check separately for copies in your backups, exports or the Windows Recycle Bin.</li><li>You can delete the local workspaces folder and any user-chosen backup folders to remove those copies. Folder locations are available from app settings and diagnostics.</li><li>Uninstalling the app may not delete user-created libraries, exports or backups. Remove those files separately if you no longer want them.</li></ul>
 
       <h2>8. Contact</h2>
       <p>If you have privacy questions, contact <a href="mailto:limingjin777@gmail.com">limingjin777@gmail.com</a>. For product help, see <a href="/support.html">ClipDock Support</a>.</p>
@@ -71,6 +78,6 @@
       </div>
     </div>
   </main>
-  <footer><div class="shell footerInner"><span>© 2026 ClipDock. Built for Windows.</span><div class="footerLinks"><a href="/">Home</a><a href="/#guides">Guides</a><a href="/support.html">Support</a><a href="mailto:limingjin777@gmail.com">Contact</a></div></div></footer>
+  <footer><div class="shell footerInner"><span>© 2026 ClipDock. Built for Windows.</span><div class="footerLinks"><a href="/docs/">Help center</a><a href="/docs/zh-cn/" lang="zh-CN">中文文档</a><a href="/">Home</a><a href="/#guides">Guides</a><a href="/support.html">Support</a><a href="mailto:limingjin777@gmail.com">Contact</a></div></div></footer>
 </body>
 </html>
