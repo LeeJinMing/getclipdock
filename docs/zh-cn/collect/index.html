@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#0b1113">
-<meta name="robots" content="noindex,follow">
-<title>连续收图，结束后挑选保存 | ClipDock 使用文档</title>
-<meta name="description" content="临时收集从其他软件复制的一系列图片，结束后自行决定哪些写入工作区。">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<title>连续复制多张截图，挑选后一次保存 | ClipDock</title>
+<meta name="description" content="手动开启连续收图，在其他软件复制多张图片，结束后勾选需要的截图并成组保存。了解暂停、去重和隐私限制。">
 <link rel="canonical" href="https://getclipdock.com/docs/zh-cn/collect/">
 <link rel="alternate" hreflang="zh-CN" href="https://getclipdock.com/docs/zh-cn/collect/">
 <link rel="alternate" hreflang="en" href="https://getclipdock.com/docs/collect/">
@@ -19,8 +19,8 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="ClipDock">
 <meta property="og:locale" content="zh_CN">
-<meta property="og:title" content="连续收图，结束后挑选保存 | ClipDock 使用文档">
-<meta property="og:description" content="临时收集从其他软件复制的一系列图片，结束后自行决定哪些写入工作区。">
+<meta property="og:title" content="连续复制多张截图，挑选后一次保存 | ClipDock">
+<meta property="og:description" content="手动开启连续收图，在其他软件复制多张图片，结束后勾选需要的截图并成组保存。了解暂停、去重和隐私限制。">
 <meta property="og:url" content="https://getclipdock.com/docs/zh-cn/collect/">
 <meta property="og:image" content="https://getclipdock.com/assets/og/guide-zh.png">
 <meta property="og:image:width" content="1200">
@@ -31,7 +31,7 @@
 <link rel="stylesheet" href="/assets/base.css">
 <link rel="stylesheet" href="/assets/help.css">
 <script src="/assets/viewer.js" defer></script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "连续收图，结束后挑选保存", "headline": "连续收图，结束后挑选保存", "description": "临时收集从其他软件复制的一系列图片，结束后自行决定哪些写入工作区。", "url": "https://getclipdock.com/docs/zh-cn/collect/", "inLanguage": "zh-CN"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "连续收图，结束后挑选保存", "headline": "连续复制多张截图，挑选后一次保存", "description": "手动开启连续收图，在其他软件复制多张图片，结束后勾选需要的截图并成组保存。了解暂停、去重和隐私限制。", "url": "https://getclipdock.com/docs/zh-cn/collect/", "inLanguage": "zh-CN"}</script>
 </head>
 <body class="manual reader">
 <a class="skip" href="#main">跳到正文</a>
@@ -47,7 +47,7 @@
 </header>
 <main class="frame docs" id="main">
   <div class="shelf">
-    <nav class="crumb" aria-label="当前位置"><a href="/docs/zh-cn/">使用文档</a><span aria-hidden="true">/</span><a href="/docs/zh-cn/#preview">2.4 预览版</a></nav>
+    <nav class="crumb" aria-label="当前位置"><a href="/docs/zh-cn/">使用文档</a><span aria-hidden="true">/</span><a href="/docs/zh-cn/#preview">ClipDock 2.4</a></nav>
     <div class="search-unit" hidden>
       <label class="search-field" for="help-query"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 6 6"/></svg><input type="search" id="help-query" maxlength="100" spellcheck="false" autocomplete="off" aria-controls="matches" aria-keyshortcuts="/" aria-label="搜索帮助" placeholder="搜微信截图、买断或 Ctrl + E"><kbd>/</kbd></label>
       <div class="live" role="status" aria-live="polite"></div>
@@ -57,20 +57,19 @@
   <div class="reading">
     <article>
       <h1>连续收图，结束后挑选保存</h1>
-      <div class="scope"><span>2.4 预览版</span><span>免费可用</span></div>
+      <div class="scope"><span>ClipDock 2.4</span><span>免费可用</span></div>
       <p class="summary">临时收集从其他软件复制的一系列图片，结束后自行决定哪些写入工作区。</p>
-      <p class="beta">本页介绍 2.4 开发预览版，当前商店版尚未提供这些入口。</p>
       <h2>操作步骤</h2>
       <ol class="steps"><li>选好工作区，先暂停正在进行的采集会话。打开“连续收图”，核对目标工作区。仅打开窗口不会开始读取剪贴板。</li><li>点“开始收图”。在另一个应用复制图片，看到缩略图后再复制下一张。开始前的内容、文字、文件列表、剪贴板历史及 ClipDock 自己的复制都会跳过。</li><li>复制敏感内容前点“暂停”。最小化会自动暂停。继续时不会补收暂停期间复制的内容。可以随时移除不要的缩略图。</li><li>点“结束并挑选”，勾选需要的图片。默认不勾选任何图片。选多张时可勾选“保存为一组”，再点“保存所选”。</li></ol>
       <div class="note"><h3>技巧与排查</h3><p>每次最多 10 分钟，含暂停时间。最多 30 张，暂存 PNG 总量上限 80 MiB，单张上限 24 MiB 和 16,777,216 像素。超限或复制过快时可能漏图，可以单独粘贴或导入。</p></div><div class="note important"><h3>注意事项</h3><p>开启期间，任何应用复制的图片都可能显示在这里。关闭并确认丢弃会清空本次未保存内容。共享屏幕前请先结束收图。</p></div>
       <figure class="shot collect"><a href="/assets/product/zh-review.png" class="zoom" data-group="article" data-title="勾选要保留的图片，可选保存为一组" data-note="" aria-label="放大查看 · 勾选要保留的图片，可选保存为一组">
           <img src="/assets/product/zh-review.png" alt="勾选要保留的图片，可选保存为一组" width="868" height="1136" loading="lazy" decoding="async">
           <span><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6m0-6-7 7M4 14v6h6m-6 0 7-7"/></svg></span>
-        </a><figcaption>勾选要保留的图片，可选保存为一组<br>2.4 预览版</figcaption></figure>
+        </a><figcaption>勾选要保留的图片，可选保存为一组<br>ClipDock 2.4</figcaption></figure>
       <div class="further"><h2>相关操作</h2><ul><li><a href="/docs/zh-cn/import/">粘贴微信截图或导入文件和文件夹</a></li><li><a href="/docs/zh-cn/sessions/">把新截图直接保存到指定工作区或分组</a></li><li><a href="/docs/zh-cn/guide/">把多张截图做成图文操作指南</a></li></ul></div>
       <div class="end"><a class="action" href="/docs/zh-cn/start/">商店版快速入门</a><a href="/docs/zh-cn/feedback/">遇到问题？</a></div>
     </article>
-    <aside><details open><summary>2.4 预览版</summary><ul><li><a href="/docs/zh-cn/quick/">用新手引导体验图文指南</a></li><li><a href="/docs/zh-cn/collect/" aria-current="page">连续收图，结束后挑选保存</a></li><li><a href="/docs/zh-cn/protected/">为新版工具准备受保护图库</a></li><li><a href="/docs/zh-cn/sessions/">把新截图直接保存到指定工作区或分组</a></li><li><a href="/docs/zh-cn/folders/">监听指定目录，按规则自动归档图片</a></li><li><a href="/docs/zh-cn/objects/">编辑对象并保留独立版本</a></li><li><a href="/docs/zh-cn/batch/">批量编辑，复用旧项目的公共操作</a></li><li><a href="/docs/zh-cn/similar/">以图查找原图、关联版本和相似截图</a></li><li><a href="/docs/zh-cn/workspace-trash/">重新打开 ClipDock 后找回已删除的工作区</a></li></ul></details>
+    <aside><details open><summary>ClipDock 2.4</summary><ul><li><a href="/docs/zh-cn/quick/">用新手引导体验图文指南</a></li><li><a href="/docs/zh-cn/collect/" aria-current="page">连续收图，结束后挑选保存</a></li><li><a href="/docs/zh-cn/protected/">为新版工具准备受保护图库</a></li><li><a href="/docs/zh-cn/sessions/">把新截图直接保存到指定工作区或分组</a></li><li><a href="/docs/zh-cn/folders/">监听指定目录，按规则自动归档图片</a></li><li><a href="/docs/zh-cn/objects/">编辑对象并保留独立版本</a></li><li><a href="/docs/zh-cn/batch/">批量编辑，复用旧项目的公共操作</a></li><li><a href="/docs/zh-cn/similar/">以图查找原图、关联版本和相似截图</a></li><li><a href="/docs/zh-cn/workspace-trash/">重新打开 ClipDock 后找回已删除的工作区</a></li></ul></details>
       <a class="link" href="/docs/zh-cn/"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg>全部主题</a></aside>
   </div>
 </main>

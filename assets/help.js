@@ -70,7 +70,7 @@
       item.textContent = t.title;
       if (t.preview) {
         const version = document.createElement('span');
-        version.textContent = zh ? '2.4 预览版' : '2.4 preview';
+        version.textContent = zh ? 'ClipDock 2.4' : 'ClipDock 2.4';
         item.appendChild(version);
       }
       list.appendChild(item);

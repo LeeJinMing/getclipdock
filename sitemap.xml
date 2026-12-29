@@ -1,244 +1,316 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://getclipdock.com/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://getclipdock.com/automatically-save-region-screenshots-windows.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://getclipdock.com/docs/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://getclipdock.com/docs/annotate/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://getclipdock.com/docs/backup/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://getclipdock.com/docs/batch/</loc>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://getclipdock.com/docs/capture/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://getclipdock.com/docs/collect/</loc>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://getclipdock.com/docs/compare/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://getclipdock.com/docs/connector/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://getclipdock.com/docs/export/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://getclipdock.com/docs/feedback/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://getclipdock.com/docs/float/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://getclipdock.com/docs/folders/</loc>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://getclipdock.com/docs/groups/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://getclipdock.com/docs/guide/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://getclipdock.com/docs/import/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://getclipdock.com/docs/long/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://getclipdock.com/docs/objects/</loc>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://getclipdock.com/docs/ocr/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://getclipdock.com/docs/organize/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://getclipdock.com/docs/privacy/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://getclipdock.com/docs/protected/</loc>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://getclipdock.com/docs/purchase/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://getclipdock.com/docs/quick/</loc>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://getclipdock.com/docs/recipes/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://getclipdock.com/docs/repair/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://getclipdock.com/docs/restore/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://getclipdock.com/docs/search/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://getclipdock.com/docs/sessions/</loc>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://getclipdock.com/docs/settings/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://getclipdock.com/docs/shortcuts/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://getclipdock.com/docs/similar/</loc>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://getclipdock.com/docs/snipping/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://getclipdock.com/docs/start/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://getclipdock.com/docs/storage/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://getclipdock.com/docs/text/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://getclipdock.com/docs/trash/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://getclipdock.com/docs/workspace-trash/</loc>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://getclipdock.com/docs/zh-cn/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://getclipdock.com/docs/zh-cn/annotate/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://getclipdock.com/docs/zh-cn/backup/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://getclipdock.com/docs/zh-cn/batch/</loc>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://getclipdock.com/docs/zh-cn/capture/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://getclipdock.com/docs/zh-cn/collect/</loc>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://getclipdock.com/docs/zh-cn/compare/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://getclipdock.com/docs/zh-cn/connector/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://getclipdock.com/docs/zh-cn/export/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://getclipdock.com/docs/zh-cn/feedback/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://getclipdock.com/docs/zh-cn/float/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://getclipdock.com/docs/zh-cn/folders/</loc>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://getclipdock.com/docs/zh-cn/groups/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://getclipdock.com/docs/zh-cn/guide/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://getclipdock.com/docs/zh-cn/import/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://getclipdock.com/docs/zh-cn/long/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://getclipdock.com/docs/zh-cn/objects/</loc>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://getclipdock.com/docs/zh-cn/ocr/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://getclipdock.com/docs/zh-cn/organize/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://getclipdock.com/docs/zh-cn/privacy/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://getclipdock.com/docs/zh-cn/protected/</loc>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://getclipdock.com/docs/zh-cn/purchase/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://getclipdock.com/docs/zh-cn/quick/</loc>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://getclipdock.com/docs/zh-cn/recipes/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://getclipdock.com/docs/zh-cn/repair/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://getclipdock.com/docs/zh-cn/restore/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://getclipdock.com/docs/zh-cn/search/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://getclipdock.com/docs/zh-cn/sessions/</loc>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://getclipdock.com/docs/zh-cn/settings/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://getclipdock.com/docs/zh-cn/shortcuts/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://getclipdock.com/docs/zh-cn/similar/</loc>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://getclipdock.com/docs/zh-cn/snipping/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://getclipdock.com/docs/zh-cn/start/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://getclipdock.com/docs/zh-cn/storage/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://getclipdock.com/docs/zh-cn/text/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://getclipdock.com/docs/zh-cn/trash/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://getclipdock.com/docs/zh-cn/workspace-trash/</loc>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://getclipdock.com/how-to-organize-screenshots-on-windows.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://getclipdock.com/organize-snipping-tool-screenshots.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://getclipdock.com/privacy.html</loc>
@@ -246,15 +318,15 @@
   </url>
   <url>
     <loc>https://getclipdock.com/screenshot-organizer-content-creators.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://getclipdock.com/scrolling-screenshot-windows.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://getclipdock.com/search-text-in-screenshots-windows.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://getclipdock.com/support.html</loc>
@@ -262,6 +334,6 @@
   </url>
   <url>
     <loc>https://getclipdock.com/zh-cn/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
 </urlset>

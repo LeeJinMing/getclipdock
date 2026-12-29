@@ -156,3 +156,15 @@ details p {max-width:42em;padding-bottom:24px;padding-right:25px}
   .guide-links a,summary {padding:17px 0}
   #features {margin-top:38px}
 }
+
+.task-nav {display:flex;justify-content:center;gap:6px 24px;flex-wrap:wrap;margin:14px auto -16px;font-size:15px}
+.task-nav a {color:var(--muted);padding:6px 0;text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--line)}
+.task-nav a:hover,.free-tools a:hover {color:var(--highlight);text-decoration:underline}
+.free-tools ul {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));list-style:none;gap:4%;margin:2.4rem 0 0;padding:0}
+.free-tools li {display:flex;flex-direction:column;scroll-margin-top:100px;border-top:2px solid var(--line);padding:1.25rem 0 0}
+.free-tools li:target {border-color:var(--highlight)}
+.free-tools h3 {font-size:clamp(21px,1.7vw,27px);letter-spacing:-.02em}
+.free-tools p {font-size:17px;margin:.6em 0 1em;flex:1}
+.free-tools li>div {display:flex;gap:8px 22px;flex-wrap:wrap}
+.free-tools .link {font-size:16px;padding:6px 0}
+@media(max-width:800px){.free-tools ul {grid-template-columns:1fr;gap:1.7rem;margin-top:1.5rem}.task-nav {font-size:14px;column-gap:16px;margin:12px 0 -8px}}

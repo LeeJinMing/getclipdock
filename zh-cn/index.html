@@ -6,8 +6,8 @@
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#0b1113">
 <meta name="robots" content="index,follow,max-image-preview:large">
-<title>ClipDock 截图工作台 | 把 Windows 截图做成操作指南</title>
-<meta name="description" content="免费收集、整理并搜索 Windows 截图。查看 ClipDock Pro 导出的图文操作指南，包含截图、备注、可编辑的 Markdown 和离线网页。">
+<title>ClipDock Windows 截图工具｜长截图、OCR 文字搜索与截图管理</title>
+<meta name="description" content="免费截取长网页、从截图中提取文字、按项目整理图片。用关键词在本机找回截图，预览分步指南。升级 Pro 后可导出离线网页、Markdown 和配图。">
 <link rel="canonical" href="https://getclipdock.com/zh-cn/">
 <link rel="alternate" hreflang="zh-CN" href="https://getclipdock.com/zh-cn/">
 <link rel="alternate" hreflang="en" href="https://getclipdock.com/">
@@ -19,8 +19,8 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ClipDock">
 <meta property="og:locale" content="zh_CN">
-<meta property="og:title" content="ClipDock 截图工作台 | 把 Windows 截图做成操作指南">
-<meta property="og:description" content="免费收集、整理并搜索 Windows 截图。查看 ClipDock Pro 导出的图文操作指南，包含截图、备注、可编辑的 Markdown 和离线网页。">
+<meta property="og:title" content="ClipDock Windows 截图工具｜长截图、OCR 文字搜索与截图管理">
+<meta property="og:description" content="免费截取长网页、从截图中提取文字、按项目整理图片。用关键词在本机找回截图，预览分步指南。升级 Pro 后可导出离线网页、Markdown 和配图。">
 <meta property="og:url" content="https://getclipdock.com/zh-cn/">
 <meta property="og:image" content="https://getclipdock.com/assets/og/guide-zh.png">
 <meta property="og:image:width" content="1200">
@@ -31,7 +31,7 @@
 <link rel="stylesheet" href="/assets/base.css">
 <link rel="stylesheet" href="/assets/web.css">
 <script src="/assets/viewer.js" defer></script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "ClipDock", "url": "https://getclipdock.com/zh-cn/", "operatingSystem": "Windows 10, Windows 11", "applicationCategory": "ProductivityApplication", "downloadUrl": "https://apps.microsoft.com/detail/9NG4M120496J", "description": "免费收集、整理并搜索 Windows 截图。查看 ClipDock Pro 导出的图文操作指南，包含截图、备注、可编辑的 Markdown 和离线网页。", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "url": "https://apps.microsoft.com/detail/9NG4M120496J"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "ClipDock", "url": "https://getclipdock.com/zh-cn/", "operatingSystem": "Windows 10, Windows 11", "applicationCategory": "ProductivityApplication", "downloadUrl": "https://apps.microsoft.com/detail/9NG4M120496J", "description": "免费截取长网页、从截图中提取文字、按项目整理图片。用关键词在本机找回截图，预览分步指南。升级 Pro 后可导出离线网页、Markdown 和配图。", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "url": "https://apps.microsoft.com/detail/9NG4M120496J"}}</script>
 </head>
 <body>
 <a class="skip" href="#main">跳到正文</a>
@@ -48,11 +48,12 @@
 <main id="main">
   <section class="intro" aria-labelledby="hero-title">
     <h1 id="hero-title">把多张截图做成<em>分步操作指南</em></h1>
-    <p>用 ClipDock Pro 把截图和备注导出为离线网页、Markdown 和配图。</p>
+    <p>免费截图、整理和搜索，用 Pro 导出带配图的操作指南。</p>
     <div class="actions">
       <a class="action primary" href="https://apps.microsoft.com/detail/9NG4M120496J?cid=clipdock_website_hero_v2_zh" rel="noopener noreferrer" target="_blank" aria-label="免费下载 Windows 版 · Microsoft Store" title="Microsoft Store">免费下载 Windows 版<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
       <a class="action" href="/assets/examples/review-zh/index.html">查看示例指南</a>
     </div>
+    <nav class="task-nav" aria-label="免费工具"><a href="#task-long">长截图</a><a href="#task-ocr">截图转文字</a><a href="#task-organize">截图整理</a></nav>
   </section>
 
   <section class="paper" aria-labelledby="sample-title">
@@ -90,6 +91,16 @@
     <div><a class="link" href="/docs/zh-cn/guide/">跟着做一份指南<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
       <a class="link" href="/assets/examples/review-zh.zip" download><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>下载示例 ZIP</a></div>
   </div>
+  <section class="segment free-tools" aria-labelledby="tools-title">
+    <h2 id="tools-title">从你手上的截图开始</h2>
+    <ul role="list"><li id="task-long"><h3>长截图</h3><p>框选网页或聊天窗口，分段滚动，保存前检查拼接结果。</p>
+        <div><a class="link" href="/docs/zh-cn/long/">查看步骤 →</a>
+        <a class="link" href="https://apps.microsoft.com/detail/9NG4M120496J?cid=clipdock_home_long_zh" target="_blank" rel="noopener noreferrer" aria-label="免费下载 · 长截图 · Microsoft Store">免费下载 ↗</a></div></li><li id="task-ocr"><h3>截图转文字</h3><p>记得报错内容却忘了文件名？输入其中几个字，在本机找回原图。</p>
+        <div><a class="link" href="/docs/zh-cn/ocr/">查看步骤 →</a>
+        <a class="link" href="https://apps.microsoft.com/detail/9NG4M120496J?cid=clipdock_home_ocr_zh" target="_blank" rel="noopener noreferrer" aria-label="免费下载 · 截图转文字 · Microsoft Store">免费下载 ↗</a></div></li><li id="task-organize"><h3>截图整理</h3><p>按项目收图，给待复核的截图加标签，置顶常用参考图。</p>
+        <div><a class="link" href="/docs/zh-cn/organize/">查看步骤 →</a>
+        <a class="link" href="https://apps.microsoft.com/detail/9NG4M120496J?cid=clipdock_home_organize_zh" target="_blank" rel="noopener noreferrer" aria-label="免费下载 · 截图整理 · Microsoft Store">免费下载 ↗</a></div></li></ul>
+  </section>
   <section id="features" class="feature segment">
     <div>
       <h2>从你平时截的图开始</h2>
